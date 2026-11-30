@@ -1,0 +1,22 @@
+<section id="mapping">
+<div class="head">
+<p class="eyebrow">Results · Job-role matching</p>
+<h2>The right job role, from free text</h2>
+</div>
+<div class="row" style="gap:96px;align-items:flex-start">
+<div class="stat" style="width:480px">
+<p class="big hot">20/21</p>
+<p class="label">hand-written descriptions matched to the correct job role</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:32px">
+<table style="font-size:28px">
+<tr><th style="width:50%">Model</th><th style="width:25%;text-align:right">Generated test</th><th style="width:25%;text-align:right">Hand-written</th></tr>
+<tr><td>Zero-shot cosine</td><td style="text-align:right">99.7%</td><td style="text-align:right">95.2%</td></tr>
+<tr><td>TF-IDF + Logistic Regression</td><td style="text-align:right">99.4%</td><td style="text-align:right">95.2%</td></tr>
+</table>
+<p class="small soft">The one miss: a generic “IT support” description, matched to Automotive. Years of experience are extracted within 0.22 years on average.</p>
+</div>
+</div>
+<div class="footer"><p>SkillSetu RPL · SIH PS 24</p><p>07</p></div>
+<aside>Be upfront: the generated descriptions are easy, so near-perfect accuracy there says more about the data than the model. The hand-written set is the honest number. Both models get 20 of 21. The zero-shot model needs no training data, which matters when a new Qualification Pack is added. The top-3 alternatives let the candidate or assessor switch roles if the first match is wrong.</aside>
+</section>

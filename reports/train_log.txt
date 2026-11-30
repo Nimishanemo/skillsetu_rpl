@@ -1,0 +1,45 @@
+
+======================================================================
+1. Dataset
+======================================================================
+QPs: 7  NOS: 21  questions: 42
+candidate profiles: 1540  graded responses: 2016
+sample profile: My name is Geeta and I am from Nagpur. Experience: 15 years (a small workshop). Earlier I also did some brake repair work. I am good at service call. Mostly I handle desktop assembly. antistatic wrist
+
+======================================================================
+2. Candidate profile -> Qualification Pack mapping
+======================================================================
+zero-shot cosine baseline  acc=0.997  macro-F1=0.997
+TF-IDF + LogReg            5-fold CV acc=0.989  test acc=0.994  macro-F1=0.994
+              precision    recall  f1-score   support
+
+   QP-AUT-01      1.000     1.000     1.000        44
+   QP-ELE-01      0.978     1.000     0.989        44
+   QP-ITH-01      1.000     1.000     1.000        44
+   QP-PLB-01      1.000     1.000     1.000        44
+   QP-SEW-01      1.000     0.977     0.989        44
+   QP-SOL-01      1.000     0.977     0.989        44
+   QP-WLD-01      0.978     1.000     0.989        44
+
+    accuracy                          0.994       308
+   macro avg      0.994     0.994     0.994       308
+weighted avg      0.994     0.994     0.994       308
+
+experience extraction MAE = 0.22 years
+hand-written challenge set (n=21): LogReg acc=0.952  zero-shot acc=0.952
+   miss: true=QP-ITH-01 pred=QP-AUT-01 :: I am in IT support for 3 years. I set up new PCs for employees, connect them to 
+
+======================================================================
+3. Automatic answer scoring (GroupKFold by question = unseen questions)
+======================================================================
+  fold 1 done
+  fold 2 done
+  fold 3 done
+  fold 4 done
+  fold 5 done
+cosine-only baseline         MAE=2.15  Pearson=0.649  QWK=0.623  pass/fail acc=0.704
+feature-based GBR (ours)     MAE=0.90  Pearson=0.930  QWK=0.925  pass/fail acc=0.878
+
+======================================================================
+Done in 95s - models in C:\Users\Vedant Punekar\Downloads\NLP\models, reports in C:\Users\Vedant Punekar\Downloads\NLP\reports
+======================================================================

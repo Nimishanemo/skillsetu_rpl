@@ -1,0 +1,28 @@
+<section id="pipeline" class="alt" style="gap:32px">
+<div class="head">
+<p class="eyebrow">How it works</p>
+<h2>One pipeline, six NLP steps</h2>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<p class="rowlabel">From the candidate’s description</p>
+<div class="steps">
+<div class="step rise" style="--i:0"><p class="n">1</p><p class="t">Clean the text</p><p class="d">Hindi and Hinglish words mapped to English, stop-words removed, words stemmed</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step rise" style="--i:1"><p class="n">2</p><p class="t">Match the job role</p><p class="d">Word and character TF-IDF into Logistic Regression, with top-3 alternatives</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step rise" style="--i:2"><p class="n">3</p><p class="t">Find skills and years</p><p class="d">Typo-tolerant dictionary matching for skills and tools; regex for experience</p></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<p class="rowlabel">From the candidate’s answers</p>
+<div class="steps">
+<div class="step blue rise" style="--i:3"><p class="n">4</p><p class="t">Pick the questions</p><p class="d">NOS units with the least evidence in the description come first</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step blue rise" style="--i:4"><p class="n">5</p><p class="t">Score each answer</p><p class="d">Rubric features into Gradient Boosting: a 0–10 score plus the points covered</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="step blue rise" style="--i:5"><p class="n">6</p><p class="t">Write the report</p><p class="d">NOS results, RPL decision, NSQF level and bridge-training plan</p></div>
+</div>
+</div>
+<div class="footer"><p>SkillSetu RPL · SIH PS 24</p><p>04</p></div>
+<aside>Top row works on the free-text description, bottom row on the answers. Everything runs offline with scikit-learn, so it can be deployed at assessment centres without internet or GPUs.</aside>
+</section>

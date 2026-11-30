@@ -1,0 +1,21 @@
+<section id="scoring" class="alt">
+<div class="head">
+<p class="eyebrow">Results · Answer scoring</p>
+<h2>Scoring answers to unseen questions</h2>
+</div>
+<div class="bars">
+<div class="barrow">
+<p class="cap">Agreement with grader (QWK, 1.0 = perfect)</p>
+<div class="track"><div class="fill base" style="width:62.3%"><p>Cosine similarity only · 0.623</p></div></div>
+<div class="track"><div class="fill ours rise" style="width:92.5%"><p>Our rubric model · 0.925</p></div></div>
+</div>
+<div class="barrow">
+<p class="cap">Pass/fail decisions matching the grader</p>
+<div class="track"><div class="fill base" style="width:70.4%"><p>Cosine similarity only · 70.4%</p></div></div>
+<div class="track"><div class="fill ours rise" style="--i:1;width:87.8%"><p>Our rubric model · 87.8%</p></div></div>
+</div>
+</div>
+<p class="soft">Average error: <b>0.90</b> points out of 10, down from 2.15. Every test question was held out of training.</p>
+<div class="footer"><p>SkillSetu RPL · SIH PS 24</p><p>08</p></div>
+<aside>We used GroupKFold by question: in each fold, the test questions never appeared in training. That's the realistic setting, because new questions get added all the time. Plain similarity to the reference answer misses paraphrases and Hinglish; checking each marking point separately is what makes the difference. Caveat: the grades here are simulated assessor scores, so the next step is validating against real assessors.</aside>
+</section>

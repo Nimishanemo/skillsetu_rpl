@@ -1,0 +1,16 @@
+<section id="techniques">
+<div class="head">
+<p class="eyebrow">Techniques</p>
+<h2>The NLP under the hood</h2>
+</div>
+<table style="font-size:28px">
+<tr><th style="width:22%">Task</th><th style="width:46%">Technique</th><th style="width:32%">Why this choice</th></tr>
+<tr><td>Text normalisation</td><td>Hindi/Hinglish lexicon, stop-words, light stemmer</td><td>Workers write in mixed languages</td></tr>
+<tr><td>Job-role mapping</td><td>Word + character TF-IDF → Logistic Regression</td><td>Character n-grams survive typos</td></tr>
+<tr><td>Skill extraction</td><td>Skill dictionary + fuzzy token matching</td><td>Explainable, needs no training</td></tr>
+<tr><td>Answer scoring</td><td>Similarity + rubric coverage → Gradient Boosting</td><td>Works on questions it hasn’t seen</td></tr>
+<tr><td>Feedback</td><td>Covered or missed, per marking point</td><td>Assessors can check every score</td></tr>
+</table>
+<div class="footer"><p>SkillSetu RPL · SIH PS 24</p><p>05</p></div>
+<aside>We chose classical, explainable NLP on purpose. It runs on a laptop with no GPU or internet, trains in under two minutes, and every score can be traced back to the words in the answer. The scoring features are question-agnostic, so adding a new question only needs a reference answer and its marking points.</aside>
+</section>

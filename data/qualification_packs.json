@@ -1,0 +1,2827 @@
+[
+  {
+    "qp_id": "QP-ELE-01",
+    "title": "Electrician Domestic",
+    "sector": "Electronics & Power",
+    "nsqf_level": 3,
+    "description": "Installs, maintains and repairs domestic electrical wiring, fittings, switchboards, fans and appliances while following electrical safety rules.",
+    "skills": [
+      {
+        "name": "house wiring",
+        "nos": 0,
+        "aliases": [
+          "house wiring",
+          "domestic wiring",
+          "concealed wiring",
+          "conduit wiring",
+          "casing capping",
+          "ghar ki wiring"
+        ]
+      },
+      {
+        "name": "switchboard fitting",
+        "nos": 0,
+        "aliases": [
+          "switchboard fitting",
+          "switch board",
+          "socket fitting",
+          "board fitting"
+        ]
+      },
+      {
+        "name": "MCB and DB installation",
+        "nos": 0,
+        "aliases": [
+          "mcb and db installation",
+          "mcb",
+          "distribution board",
+          "db box",
+          "rccb",
+          "elcb"
+        ]
+      },
+      {
+        "name": "earthing",
+        "nos": 1,
+        "aliases": [
+          "earthing",
+          "earth pit",
+          "grounding",
+          "earthing work"
+        ]
+      },
+      {
+        "name": "electrical safety",
+        "nos": 1,
+        "aliases": [
+          "electrical safety",
+          "lockout tagout",
+          "shock first aid",
+          "insulated tools"
+        ]
+      },
+      {
+        "name": "fault finding",
+        "nos": 2,
+        "aliases": [
+          "fault finding",
+          "troubleshooting",
+          "short circuit repair",
+          "tripping problem"
+        ]
+      },
+      {
+        "name": "fan and appliance repair",
+        "nos": 2,
+        "aliases": [
+          "fan and appliance repair",
+          "ceiling fan repair",
+          "fan winding",
+          "capacitor change",
+          "appliance repair"
+        ]
+      },
+      {
+        "name": "use of multimeter",
+        "nos": 2,
+        "aliases": [
+          "use of multimeter",
+          "multimeter",
+          "megger",
+          "line tester",
+          "clamp meter"
+        ]
+      }
+    ],
+    "tools": [
+      "line tester",
+      "multimeter",
+      "megger",
+      "wire stripper",
+      "plier",
+      "screwdriver set",
+      "drill machine"
+    ],
+    "nos": [
+      {
+        "id": "ELE-N01",
+        "title": "Install domestic wiring and fittings",
+        "bridge_module": "Wiring layout, load calculation & wire sizing (16 hrs)",
+        "questions": [
+          {
+            "id": "ELE-Q1",
+            "text": "How would you plan and install the wiring for a new room with lights, a fan and sockets?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "layout",
+                  "load",
+                  "plan",
+                  "diagram",
+                  "circuit"
+                ],
+                "text": "First I prepare the wiring layout diagram and calculate the total load of all points.",
+                "alts": [
+                  "I draw a plan of the switch board, fan and light points and check the total load.",
+                  "pehle layout banata hu aur sab points ka load calculate karta hu."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "wire size",
+                  "sq mm",
+                  "gauge",
+                  "conduit",
+                  "casing",
+                  "pvc pipe"
+                ],
+                "text": "I select the correct wire size, 1.5 sq mm for lights and 2.5 sq mm for sockets, and run it in PVC conduit.",
+                "alts": [
+                  "Proper gauge copper wire is chosen as per load and laid inside conduit pipe.",
+                  "taar ka size load ke hisab se lete hai and conduit pipe me dalte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "mcb",
+                  "earthing",
+                  "earth",
+                  "megger",
+                  "insulation",
+                  "continuity"
+                ],
+                "text": "Each circuit is connected through an MCB, every socket is earthed and I test continuity and insulation before giving supply.",
+                "alts": [
+                  "I give earthing to the sockets, protect circuits with MCB and check with megger before switching on.",
+                  "MCB lagata hu, earthing karta hu fir tester se check karke supply deta hu."
+                ]
+              }
+            ],
+            "reference": "First I prepare the wiring layout diagram and calculate the total load of all points. I select the correct wire size, 1.5 sq mm for lights and 2.5 sq mm for sockets, and run it in PVC conduit. Each circuit is connected through an MCB, every socket is earthed and I test continuity and insulation before giving supply."
+          },
+          {
+            "id": "ELE-Q2",
+            "text": "What is the difference between series and parallel connection, and which one is used in house wiring?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "parallel",
+                  "house",
+                  "domestic"
+                ],
+                "text": "Parallel connection is used in house wiring.",
+                "alts": [
+                  "In homes all points are connected in parallel.",
+                  "ghar me parallel connection hota hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "same voltage",
+                  "full voltage",
+                  "independent",
+                  "separately",
+                  "switch"
+                ],
+                "text": "In parallel every appliance gets the full supply voltage and can be switched independently.",
+                "alts": [
+                  "Each load gets the same voltage and works separately with its own switch."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "series",
+                  "one fails",
+                  "fail",
+                  "divide",
+                  "all go off"
+                ],
+                "text": "In series the voltage is divided and if one load fails all the others go off.",
+                "alts": [
+                  "In series connection voltage gets divided and when one bulb fuses all bulbs stop."
+                ]
+              }
+            ],
+            "reference": "Parallel connection is used in house wiring. In parallel every appliance gets the full supply voltage and can be switched independently. In series the voltage is divided and if one load fails all the others go off."
+          }
+        ]
+      },
+      {
+        "id": "ELE-N02",
+        "title": "Follow electrical safety and first aid",
+        "bridge_module": "Electrical safety, LOTO & CPR first aid (8 hrs)",
+        "questions": [
+          {
+            "id": "ELE-Q3",
+            "text": "What safety precautions do you take before working on an electrical circuit?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "switch off",
+                  "isolate",
+                  "mcb off",
+                  "lockout",
+                  "tag",
+                  "supply off"
+                ],
+                "text": "I switch off and isolate the supply at the MCB and put a lockout tag.",
+                "alts": [
+                  "Main supply is cut and a tag is put so nobody switches it on.",
+                  "pehle main supply band karta hu aur board par tag laga deta hu."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "tester",
+                  "multimeter",
+                  "dead",
+                  "verify",
+                  "no current"
+                ],
+                "text": "I verify the circuit is dead using a tester or multimeter.",
+                "alts": [
+                  "Check with line tester that no current is present."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "gloves",
+                  "rubber",
+                  "insulated",
+                  "ppe",
+                  "shoes",
+                  "mat"
+                ],
+                "text": "I wear PPE like insulated gloves and rubber shoes and use insulated tools.",
+                "alts": [
+                  "Use rubber gloves, safety shoes and tools with insulated handles.",
+                  "rubber ke dastane aur joote pehenta hu."
+                ]
+              }
+            ],
+            "reference": "I switch off and isolate the supply at the MCB and put a lockout tag. I verify the circuit is dead using a tester or multimeter. I wear PPE like insulated gloves and rubber shoes and use insulated tools."
+          },
+          {
+            "id": "ELE-Q4",
+            "text": "What will you do if a person gets an electric shock?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "switch off",
+                  "supply",
+                  "mains",
+                  "touch",
+                  "cut"
+                ],
+                "text": "Immediately switch off the supply and do not touch the person directly.",
+                "alts": [
+                  "First cut the main power, never touch the victim with bare hands."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "wooden",
+                  "wood",
+                  "dry",
+                  "non conducting",
+                  "stick",
+                  "plastic"
+                ],
+                "text": "Separate the person from the source using a dry wooden stick or other non-conducting object.",
+                "alts": [
+                  "Use dry wood or plastic to push the person away from the wire.",
+                  "sukhi lakdi se person ko wire se alag karte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "cpr",
+                  "first aid",
+                  "ambulance",
+                  "doctor",
+                  "breathing",
+                  "hospital"
+                ],
+                "text": "Check breathing, give CPR or first aid and call an ambulance.",
+                "alts": [
+                  "Give first aid, start CPR if not breathing and take to hospital."
+                ]
+              }
+            ],
+            "reference": "Immediately switch off the supply and do not touch the person directly. Separate the person from the source using a dry wooden stick or other non-conducting object. Check breathing, give CPR or first aid and call an ambulance."
+          }
+        ]
+      },
+      {
+        "id": "ELE-N03",
+        "title": "Diagnose and repair electrical faults",
+        "bridge_module": "Fault diagnosis with multimeter & megger (12 hrs)",
+        "questions": [
+          {
+            "id": "ELE-Q5",
+            "text": "An MCB trips again and again when a room is switched on. How do you find the fault?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "disconnect",
+                  "one by one",
+                  "ek ek",
+                  "isolate",
+                  "load",
+                  "appliance"
+                ],
+                "text": "I disconnect all loads and reconnect them one by one to isolate the faulty circuit.",
+                "alts": [
+                  "Remove all appliances, then switch on each point separately to find which one trips.",
+                  "ek ek karke load lagake dekhta hu kaunse se trip ho raha hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "short circuit",
+                  "insulation",
+                  "megger",
+                  "multimeter",
+                  "earth leakage"
+                ],
+                "text": "I check for short circuit or earth leakage using a multimeter and megger.",
+                "alts": [
+                  "Insulation test with megger shows if there is a short or leakage to earth."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "overload",
+                  "rating",
+                  "replace",
+                  "damaged"
+                ],
+                "text": "I compare the load with the MCB rating for overload and replace the damaged wire or MCB.",
+                "alts": [
+                  "If load is more than MCB rating it is overload, damaged wires are changed."
+                ]
+              }
+            ],
+            "reference": "I disconnect all loads and reconnect them one by one to isolate the faulty circuit. I check for short circuit or earth leakage using a multimeter and megger. I compare the load with the MCB rating for overload and replace the damaged wire or MCB."
+          },
+          {
+            "id": "ELE-Q6",
+            "text": "How do you test a ceiling fan that is not running?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "supply",
+                  "voltage",
+                  "regulator"
+                ],
+                "text": "Check the supply voltage at the switch and the regulator.",
+                "alts": [
+                  "First see if power is coming through switch and regulator."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "capacitor"
+                ],
+                "text": "Test or replace the capacitor.",
+                "alts": [
+                  "Mostly the capacitor is weak so I check it and change it.",
+                  "capacitor kharab ho to badal dete hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "winding",
+                  "continuity",
+                  "bearing",
+                  "coil"
+                ],
+                "text": "Check winding continuity and the bearings.",
+                "alts": [
+                  "Test the coil with multimeter for continuity and see if the bearing is jammed."
+                ]
+              }
+            ],
+            "reference": "Check the supply voltage at the switch and the regulator. Test or replace the capacitor. Check winding continuity and the bearings."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "qp_id": "QP-PLB-01",
+    "title": "Plumber General",
+    "sector": "Plumbing",
+    "nsqf_level": 4,
+    "description": "Installs and maintains water supply and drainage pipelines, sanitary fixtures and fittings in residential and commercial buildings, and repairs leaks.",
+    "skills": [
+      {
+        "name": "pipe installation",
+        "nos": 0,
+        "aliases": [
+          "pipe installation",
+          "pipe fitting",
+          "pipeline work",
+          "cpvc",
+          "upvc",
+          "gi pipe",
+          "ppr pipe"
+        ]
+      },
+      {
+        "name": "pipe joining",
+        "nos": 0,
+        "aliases": [
+          "pipe joining",
+          "solvent welding",
+          "threading",
+          "pipe joint"
+        ]
+      },
+      {
+        "name": "drainage line",
+        "nos": 0,
+        "aliases": [
+          "drainage line",
+          "drainage",
+          "sewer line",
+          "soil pipe",
+          "nali"
+        ]
+      },
+      {
+        "name": "leak repair",
+        "nos": 1,
+        "aliases": [
+          "leak repair",
+          "leakage repair",
+          "leak detection",
+          "seepage"
+        ]
+      },
+      {
+        "name": "tap repair",
+        "nos": 1,
+        "aliases": [
+          "tap repair",
+          "faucet repair",
+          "washer change",
+          "tap fitting"
+        ]
+      },
+      {
+        "name": "pressure testing",
+        "nos": 1,
+        "aliases": [
+          "pressure testing",
+          "hydro test",
+          "pressure test"
+        ]
+      },
+      {
+        "name": "sanitary fitting",
+        "nos": 2,
+        "aliases": [
+          "sanitary fitting",
+          "wc fitting",
+          "toilet installation",
+          "wash basin",
+          "commode",
+          "geyser fitting"
+        ]
+      },
+      {
+        "name": "water tank connection",
+        "nos": 2,
+        "aliases": [
+          "water tank connection",
+          "overhead tank",
+          "tank fitting",
+          "motor pump fitting"
+        ]
+      }
+    ],
+    "tools": [
+      "pipe wrench",
+      "pipe cutter",
+      "threading die",
+      "spirit level",
+      "pressure gauge",
+      "teflon tape"
+    ],
+    "nos": [
+      {
+        "id": "PLB-N01",
+        "title": "Install water supply and drainage pipelines",
+        "bridge_module": "Pipe materials, joining & drainage gradients (12 hrs)",
+        "questions": [
+          {
+            "id": "PLB-Q1",
+            "text": "Explain the steps to join CPVC pipes for a hot water line.",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "cut",
+                  "square",
+                  "deburr",
+                  "chamfer",
+                  "cutter"
+                ],
+                "text": "Cut the pipe square with a pipe cutter and deburr the edge.",
+                "alts": [
+                  "Pipe is cut straight with cutter and the burr is removed.",
+                  "cutter se seedha kaat ke burr saaf karte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "solvent",
+                  "cement",
+                  "primer",
+                  "glue"
+                ],
+                "text": "Apply CPVC solvent cement on the pipe and inside the fitting.",
+                "alts": [
+                  "Put CPVC solution glue on both pipe and fitting."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "cure",
+                  "hold",
+                  "pressure test",
+                  "dry",
+                  "twist"
+                ],
+                "text": "Insert with a quarter twist, hold, let it cure and then pressure test.",
+                "alts": [
+                  "Push it in, hold for some seconds, leave to dry and then check with pressure."
+                ]
+              }
+            ],
+            "reference": "Cut the pipe square with a pipe cutter and deburr the edge. Apply CPVC solvent cement on the pipe and inside the fitting. Insert with a quarter twist, hold, let it cure and then pressure test."
+          },
+          {
+            "id": "PLB-Q2",
+            "text": "How do you decide the slope for a drainage pipe and why is it needed?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "slope",
+                  "gradient",
+                  "1 in 40",
+                  "1 in 60",
+                  "fall"
+                ],
+                "text": "Give a slope of about 1 in 40 to 1 in 60 for the drain pipe.",
+                "alts": [
+                  "Gradient is kept around 1:40 so water falls properly.",
+                  "pipe ko dhalan dete hai, 1 in 40 jitna."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "flow",
+                  "blockage",
+                  "self cleansing",
+                  "gravity",
+                  "choke"
+                ],
+                "text": "The slope gives self-cleansing flow by gravity and prevents blockage.",
+                "alts": [
+                  "With proper fall waste flows by gravity and the line does not choke."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "spirit level",
+                  "level",
+                  "trap",
+                  "vent"
+                ],
+                "text": "Check the slope with a spirit level and provide traps and vent pipe.",
+                "alts": [
+                  "Use spirit level to check and give vent pipe and trap."
+                ]
+              }
+            ],
+            "reference": "Give a slope of about 1 in 40 to 1 in 60 for the drain pipe. The slope gives self-cleansing flow by gravity and prevents blockage. Check the slope with a spirit level and provide traps and vent pipe."
+          }
+        ]
+      },
+      {
+        "id": "PLB-N02",
+        "title": "Detect and repair leaks",
+        "bridge_module": "Leak detection & pressure testing (8 hrs)",
+        "questions": [
+          {
+            "id": "PLB-Q3",
+            "text": "How will you find a hidden leak in a concealed pipeline?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "meter",
+                  "pressure gauge",
+                  "close taps",
+                  "drop"
+                ],
+                "text": "Close all taps and check if the water meter or pressure gauge still shows a drop.",
+                "alts": [
+                  "Shut every tap and watch the meter, if it moves there is a leak."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "damp",
+                  "moisture",
+                  "wet patch",
+                  "seepage",
+                  "thermal"
+                ],
+                "text": "Look for damp patches and seepage on walls, use a moisture meter.",
+                "alts": [
+                  "Wet spots on the wall show the leak area, moisture meter helps.",
+                  "deewar pe seelan dekhte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "isolate",
+                  "section",
+                  "pressure test",
+                  "valve"
+                ],
+                "text": "Isolate sections with valves and pressure test each section.",
+                "alts": [
+                  "Close valves one section at a time and do pressure test to find the line."
+                ]
+              }
+            ],
+            "reference": "Close all taps and check if the water meter or pressure gauge still shows a drop. Look for damp patches and seepage on walls, use a moisture meter. Isolate sections with valves and pressure test each section."
+          },
+          {
+            "id": "PLB-Q4",
+            "text": "How do you repair a leaking tap?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "shut",
+                  "valve",
+                  "supply off",
+                  "stop cock",
+                  "angle valve"
+                ],
+                "text": "Shut off the supply valve first.",
+                "alts": [
+                  "Close the angle valve or stop cock.",
+                  "pehle valve band karte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "washer",
+                  "cartridge",
+                  "spindle",
+                  "o ring"
+                ],
+                "text": "Open the tap and replace the worn washer, O-ring or cartridge.",
+                "alts": [
+                  "Change the old washer or the spindle cartridge."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "teflon",
+                  "tape",
+                  "reassemble",
+                  "leakage"
+                ],
+                "text": "Reassemble with teflon tape on threads and test for leakage.",
+                "alts": [
+                  "Fit it back using teflon tape and open water to check."
+                ]
+              }
+            ],
+            "reference": "Shut off the supply valve first. Open the tap and replace the worn washer, O-ring or cartridge. Reassemble with teflon tape on threads and test for leakage."
+          }
+        ]
+      },
+      {
+        "id": "PLB-N03",
+        "title": "Install sanitary fixtures",
+        "bridge_module": "Sanitaryware installation & traps (8 hrs)",
+        "questions": [
+          {
+            "id": "PLB-Q5",
+            "text": "What are the steps to install a western toilet (WC)?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "outlet",
+                  "soil pipe",
+                  "mark",
+                  "align",
+                  "position"
+                ],
+                "text": "Mark the position and align the WC outlet with the soil pipe.",
+                "alts": [
+                  "Place the commode so its outlet matches the soil pipe and mark the holes."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "connector",
+                  "wax ring",
+                  "bolts",
+                  "level",
+                  "seal"
+                ],
+                "text": "Fix it with a pan connector or wax ring, bolts and check it is level.",
+                "alts": [
+                  "Use rubber connector for sealing, tighten bolts and check level."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "cistern",
+                  "flush",
+                  "inlet",
+                  "leak test"
+                ],
+                "text": "Connect the cistern inlet and test flushing for leaks.",
+                "alts": [
+                  "Connect water to flush tank, flush and check no leakage."
+                ]
+              }
+            ],
+            "reference": "Mark the position and align the WC outlet with the soil pipe. Fix it with a pan connector or wax ring, bolts and check it is level. Connect the cistern inlet and test flushing for leaks."
+          },
+          {
+            "id": "PLB-Q6",
+            "text": "Why is a trap (P-trap or S-trap) used in a wash basin?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "water seal"
+                ],
+                "text": "A trap holds a water seal.",
+                "alts": [
+                  "Some water always stays in the bend, called water seal."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "gas",
+                  "smell",
+                  "odour",
+                  "insects"
+                ],
+                "text": "The water seal stops foul gases, smell and insects coming from the drain.",
+                "alts": [
+                  "It blocks bad smell and gas from sewer.",
+                  "nali ki badbu andar nahi aati."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "wall",
+                  "floor",
+                  "p trap",
+                  "s trap"
+                ],
+                "text": "P-trap is used for wall outlet and S-trap for floor outlet.",
+                "alts": [
+                  "S trap goes to floor and P trap to wall."
+                ]
+              }
+            ],
+            "reference": "A trap holds a water seal. The water seal stops foul gases, smell and insects coming from the drain. P-trap is used for wall outlet and S-trap for floor outlet."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "qp_id": "QP-ITH-01",
+    "title": "Field Technician - Computing and Peripherals",
+    "sector": "Electronics & IT Hardware",
+    "nsqf_level": 4,
+    "description": "Assembles, installs, troubleshoots and repairs desktops, laptops, printers and peripherals at customer sites, installs operating systems and provides service.",
+    "skills": [
+      {
+        "name": "computer assembly",
+        "nos": 0,
+        "aliases": [
+          "computer assembly",
+          "pc assembly",
+          "desktop assembly",
+          "motherboard",
+          "ram installation",
+          "smps"
+        ]
+      },
+      {
+        "name": "hardware troubleshooting",
+        "nos": 0,
+        "aliases": [
+          "hardware troubleshooting",
+          "no display",
+          "beep code",
+          "hardware repair",
+          "chip level"
+        ]
+      },
+      {
+        "name": "os installation",
+        "nos": 1,
+        "aliases": [
+          "os installation",
+          "windows installation",
+          "formatting",
+          "linux installation",
+          "bootable usb"
+        ]
+      },
+      {
+        "name": "software troubleshooting",
+        "nos": 1,
+        "aliases": [
+          "software troubleshooting",
+          "virus removal",
+          "driver installation",
+          "slow laptop"
+        ]
+      },
+      {
+        "name": "printer repair",
+        "nos": 1,
+        "aliases": [
+          "printer repair",
+          "printer service",
+          "toner",
+          "cartridge refill"
+        ]
+      },
+      {
+        "name": "networking basics",
+        "nos": 1,
+        "aliases": [
+          "networking basics",
+          "lan cabling",
+          "router configuration",
+          "wifi setup"
+        ]
+      },
+      {
+        "name": "customer handling",
+        "nos": 2,
+        "aliases": [
+          "customer handling",
+          "customer service",
+          "service call",
+          "job sheet",
+          "client handling"
+        ]
+      },
+      {
+        "name": "data backup",
+        "nos": 2,
+        "aliases": [
+          "data backup",
+          "backup",
+          "data recovery"
+        ]
+      }
+    ],
+    "tools": [
+      "screwdriver kit",
+      "antistatic wrist strap",
+      "multimeter",
+      "bootable pendrive",
+      "crimping tool"
+    ],
+    "nos": [
+      {
+        "id": "ITH-N01",
+        "title": "Assemble and troubleshoot computer hardware",
+        "bridge_module": "PC assembly, POST & beep codes (12 hrs)",
+        "questions": [
+          {
+            "id": "ITH-Q1",
+            "text": "Describe how you assemble a desktop computer.",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "antistatic",
+                  "wrist strap",
+                  "esd",
+                  "static"
+                ],
+                "text": "Take ESD precautions using an antistatic wrist strap.",
+                "alts": [
+                  "Wear anti static band so static does not damage parts."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "cpu",
+                  "processor",
+                  "thermal paste",
+                  "ram",
+                  "motherboard",
+                  "cooler"
+                ],
+                "text": "Fix the CPU with thermal paste and cooler, insert RAM and mount the motherboard in the cabinet.",
+                "alts": [
+                  "Install processor, apply thermal paste, put RAM sticks and fix motherboard."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "smps",
+                  "power",
+                  "ssd",
+                  "hard disk",
+                  "post",
+                  "front panel"
+                ],
+                "text": "Connect SMPS power cables, SSD or hard disk and front panel, then power on and check POST.",
+                "alts": [
+                  "Connect power supply cables and storage, then start and see the POST screen."
+                ]
+              }
+            ],
+            "reference": "Take ESD precautions using an antistatic wrist strap. Fix the CPU with thermal paste and cooler, insert RAM and mount the motherboard in the cabinet. Connect SMPS power cables, SSD or hard disk and front panel, then power on and check POST."
+          },
+          {
+            "id": "ITH-Q2",
+            "text": "A computer gives beep sounds and no display. What will you check?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "beep code",
+                  "bios",
+                  "manual"
+                ],
+                "text": "Identify the meaning of the beep code from the BIOS manual.",
+                "alts": [
+                  "Count the beeps and check the BIOS beep code."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "ram",
+                  "reseat",
+                  "clean",
+                  "eraser"
+                ],
+                "text": "Remove, clean and reseat the RAM.",
+                "alts": [
+                  "Take out RAM, clean contacts with eraser and put back.",
+                  "RAM nikal ke saaf karke wapas lagate hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "graphics",
+                  "display cable",
+                  "vga",
+                  "hdmi",
+                  "cmos"
+                ],
+                "text": "Check the graphics card and display cable and reset CMOS.",
+                "alts": [
+                  "Check VGA or HDMI cable, graphics card, and do CMOS reset."
+                ]
+              }
+            ],
+            "reference": "Identify the meaning of the beep code from the BIOS manual. Remove, clean and reseat the RAM. Check the graphics card and display cable and reset CMOS."
+          }
+        ]
+      },
+      {
+        "id": "ITH-N02",
+        "title": "Install and maintain operating systems and software",
+        "bridge_module": "OS deployment, drivers & performance tuning (10 hrs)",
+        "questions": [
+          {
+            "id": "ITH-Q3",
+            "text": "How do you install the Windows operating system on a new laptop?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "bootable",
+                  "usb",
+                  "media creation",
+                  "rufus",
+                  "pendrive"
+                ],
+                "text": "Create a bootable USB with the media creation tool.",
+                "alts": [
+                  "Make bootable pendrive using Rufus."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "boot order",
+                  "bios",
+                  "uefi",
+                  "partition"
+                ],
+                "text": "Set boot order in BIOS or UEFI and create partitions.",
+                "alts": [
+                  "Go to BIOS, select USB first in boot order, then make disk partitions."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "driver",
+                  "update",
+                  "activate",
+                  "antivirus"
+                ],
+                "text": "After installation install drivers, updates, activate Windows and antivirus.",
+                "alts": [
+                  "Install all drivers and updates and put antivirus."
+                ]
+              }
+            ],
+            "reference": "Create a bootable USB with the media creation tool. Set boot order in BIOS or UEFI and create partitions. After installation install drivers, updates, activate Windows and antivirus."
+          },
+          {
+            "id": "ITH-Q4",
+            "text": "A laptop has become very slow. How do you troubleshoot?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "task manager",
+                  "startup",
+                  "cpu usage",
+                  "process"
+                ],
+                "text": "Check Task Manager for high CPU usage and disable startup programs.",
+                "alts": [
+                  "Open task manager, see which process is using more and stop startup apps."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "virus",
+                  "malware",
+                  "antivirus",
+                  "scan"
+                ],
+                "text": "Run a full malware scan with antivirus.",
+                "alts": [
+                  "Scan for virus.",
+                  "virus scan karte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "disk space",
+                  "cleanup",
+                  "upgrade",
+                  "ssd",
+                  "ram"
+                ],
+                "text": "Free up disk space and suggest upgrading RAM or SSD.",
+                "alts": [
+                  "Do disk cleanup and if needed upgrade to SSD or more RAM."
+                ]
+              }
+            ],
+            "reference": "Check Task Manager for high CPU usage and disable startup programs. Run a full malware scan with antivirus. Free up disk space and suggest upgrading RAM or SSD."
+          }
+        ]
+      },
+      {
+        "id": "ITH-N03",
+        "title": "Provide customer service and protect data",
+        "bridge_module": "Customer communication & data privacy (6 hrs)",
+        "questions": [
+          {
+            "id": "ITH-Q5",
+            "text": "How do you handle an angry customer whose printer is not working?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "listen",
+                  "calm",
+                  "polite",
+                  "empathize",
+                  "apologize"
+                ],
+                "text": "Listen calmly and politely and empathize with the customer.",
+                "alts": [
+                  "Stay calm, listen to the problem fully and say sorry for the trouble."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "explain",
+                  "estimate",
+                  "inform",
+                  "how much time"
+                ],
+                "text": "Explain the problem and give a time estimate for repair.",
+                "alts": [
+                  "Tell the customer what is wrong and how much time it will take."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "job sheet",
+                  "record",
+                  "ticket",
+                  "follow up",
+                  "feedback"
+                ],
+                "text": "Resolve the issue, record it in the job sheet and follow up for feedback.",
+                "alts": [
+                  "Fix it, close the ticket and call later for feedback."
+                ]
+              }
+            ],
+            "reference": "Listen calmly and politely and empathize with the customer. Explain the problem and give a time estimate for repair. Resolve the issue, record it in the job sheet and follow up for feedback."
+          },
+          {
+            "id": "ITH-Q6",
+            "text": "What do you do to protect customer data while repairing a computer?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "consent",
+                  "permission",
+                  "privacy",
+                  "personal files"
+                ],
+                "text": "Take consent and never open personal files.",
+                "alts": [
+                  "Do not see customer's personal photos or files without permission."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "backup"
+                ],
+                "text": "Take a backup before repair.",
+                "alts": [
+                  "Data backup is taken first."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "wipe",
+                  "password",
+                  "confidential",
+                  "delete"
+                ],
+                "text": "Keep passwords confidential and securely wipe data from replaced drives.",
+                "alts": [
+                  "Don't save their password and erase old disk properly."
+                ]
+              }
+            ],
+            "reference": "Take consent and never open personal files. Take a backup before repair. Keep passwords confidential and securely wipe data from replaced drives."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "qp_id": "QP-AUT-01",
+    "title": "Automotive Service Technician (Light Motor Vehicle)",
+    "sector": "Automotive",
+    "nsqf_level": 4,
+    "description": "Carries out periodic maintenance, inspection, diagnosis and repair of light motor vehicles including engine, brakes, suspension and electricals.",
+    "skills": [
+      {
+        "name": "periodic maintenance",
+        "nos": 0,
+        "aliases": [
+          "periodic maintenance",
+          "car service",
+          "vehicle servicing",
+          "oil change",
+          "general service"
+        ]
+      },
+      {
+        "name": "tyre and battery check",
+        "nos": 0,
+        "aliases": [
+          "tyre and battery check",
+          "wheel alignment",
+          "tyre rotation",
+          "battery check"
+        ]
+      },
+      {
+        "name": "brake repair",
+        "nos": 1,
+        "aliases": [
+          "brake repair",
+          "brake pad change",
+          "brake bleeding",
+          "brake overhaul",
+          "brake shoe"
+        ]
+      },
+      {
+        "name": "suspension repair",
+        "nos": 1,
+        "aliases": [
+          "suspension repair",
+          "shock absorber",
+          "suspension work"
+        ]
+      },
+      {
+        "name": "engine diagnosis",
+        "nos": 2,
+        "aliases": [
+          "engine diagnosis",
+          "engine repair",
+          "engine overhaul",
+          "overheating problem",
+          "tuning"
+        ]
+      },
+      {
+        "name": "obd scanning",
+        "nos": 2,
+        "aliases": [
+          "obd scanning",
+          "scanner",
+          "obd",
+          "fault code",
+          "diagnostic tool"
+        ]
+      },
+      {
+        "name": "clutch and gearbox",
+        "nos": 2,
+        "aliases": [
+          "clutch and gearbox",
+          "clutch plate",
+          "gear box",
+          "transmission"
+        ]
+      },
+      {
+        "name": "auto electrical",
+        "nos": 2,
+        "aliases": [
+          "auto electrical",
+          "car wiring",
+          "self starter",
+          "alternator"
+        ]
+      }
+    ],
+    "tools": [
+      "torque wrench",
+      "jack",
+      "obd scanner",
+      "socket set",
+      "feeler gauge",
+      "car lift"
+    ],
+    "nos": [
+      {
+        "id": "AUT-N01",
+        "title": "Carry out periodic maintenance",
+        "bridge_module": "Periodic maintenance schedule & fluids (8 hrs)",
+        "questions": [
+          {
+            "id": "AUT-Q1",
+            "text": "What jobs are done during the periodic service of a car?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "engine oil",
+                  "oil filter"
+                ],
+                "text": "Change the engine oil and oil filter.",
+                "alts": [
+                  "Engine oil and filter are replaced.",
+                  "engine oil aur filter badalte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "air filter",
+                  "coolant",
+                  "brake fluid",
+                  "top up"
+                ],
+                "text": "Check air filter, coolant and brake fluid and top up.",
+                "alts": [
+                  "Clean air filter and top up coolant and brake oil."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "tyre",
+                  "pressure",
+                  "rotation",
+                  "battery",
+                  "lights"
+                ],
+                "text": "Check tyre pressure, rotate tyres and check battery and lights.",
+                "alts": [
+                  "Check air in tyres, battery and all lights."
+                ]
+              }
+            ],
+            "reference": "Change the engine oil and oil filter. Check air filter, coolant and brake fluid and top up. Check tyre pressure, rotate tyres and check battery and lights."
+          },
+          {
+            "id": "AUT-Q2",
+            "text": "How do you check the engine oil level and quality?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "level ground",
+                  "engine off",
+                  "cool",
+                  "wait"
+                ],
+                "text": "Park on level ground with the engine off and cool.",
+                "alts": [
+                  "Stop the engine and wait some minutes on flat ground."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "dipstick",
+                  "min",
+                  "max",
+                  "mark"
+                ],
+                "text": "Pull the dipstick, wipe it, reinsert and see that oil is between MIN and MAX.",
+                "alts": [
+                  "Use dipstick, oil should be between the two marks."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "colour",
+                  "black",
+                  "sludge",
+                  "viscosity",
+                  "thick"
+                ],
+                "text": "Check the colour and viscosity; change if black or sludgy.",
+                "alts": [
+                  "If oil is very black or thick it needs change.",
+                  "oil kala ho gaya ho to change karte hai."
+                ]
+              }
+            ],
+            "reference": "Park on level ground with the engine off and cool. Pull the dipstick, wipe it, reinsert and see that oil is between MIN and MAX. Check the colour and viscosity; change if black or sludgy."
+          }
+        ]
+      },
+      {
+        "id": "AUT-N02",
+        "title": "Inspect and repair brake system",
+        "bridge_module": "Hydraulic brake service (8 hrs)",
+        "questions": [
+          {
+            "id": "AUT-Q3",
+            "text": "A customer complains of brake noise and weak braking. What will you inspect?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "pad",
+                  "shoe",
+                  "lining",
+                  "wear"
+                ],
+                "text": "Inspect brake pads or shoes for wear.",
+                "alts": [
+                  "Check the brake lining thickness.",
+                  "brake pad ghis gaye hai kya dekhte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "disc",
+                  "rotor",
+                  "drum",
+                  "scoring"
+                ],
+                "text": "Check the disc or drum for scoring.",
+                "alts": [
+                  "See if rotor has lines or damage."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "fluid",
+                  "leak",
+                  "bleed",
+                  "air"
+                ],
+                "text": "Check brake fluid level and leaks and bleed air from the system.",
+                "alts": [
+                  "Check oil leak in brake line and remove air by bleeding."
+                ]
+              }
+            ],
+            "reference": "Inspect brake pads or shoes for wear. Check the disc or drum for scoring. Check brake fluid level and leaks and bleed air from the system."
+          },
+          {
+            "id": "AUT-Q4",
+            "text": "Explain the procedure of bleeding brakes.",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "master cylinder",
+                  "reservoir",
+                  "fill"
+                ],
+                "text": "Fill the master cylinder reservoir with brake fluid.",
+                "alts": [
+                  "Top up brake oil in master cylinder."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "farthest",
+                  "bleed screw",
+                  "nipple",
+                  "pedal",
+                  "press"
+                ],
+                "text": "Start from the farthest wheel, open the bleed screw while a helper presses the pedal.",
+                "alts": [
+                  "Begin at the wheel far from master cylinder, open nipple while pedal is pressed."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "bubble",
+                  "tighten",
+                  "top up",
+                  "firm"
+                ],
+                "text": "Repeat until fluid is bubble-free, tighten, top up and check the pedal is firm.",
+                "alts": [
+                  "Do till no air bubbles come, close nipple and check pedal is hard."
+                ]
+              }
+            ],
+            "reference": "Fill the master cylinder reservoir with brake fluid. Start from the farthest wheel, open the bleed screw while a helper presses the pedal. Repeat until fluid is bubble-free, tighten, top up and check the pedal is firm."
+          }
+        ]
+      },
+      {
+        "id": "AUT-N03",
+        "title": "Diagnose engine faults",
+        "bridge_module": "Engine cooling & OBD diagnostics (10 hrs)",
+        "questions": [
+          {
+            "id": "AUT-Q5",
+            "text": "The engine is overheating. How do you diagnose it?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "coolant",
+                  "radiator",
+                  "leak",
+                  "cap"
+                ],
+                "text": "Check coolant level, leaks and the radiator cap.",
+                "alts": [
+                  "See if coolant is low or leaking from radiator.",
+                  "coolant kam to nahi, leakage dekhte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "thermostat",
+                  "water pump"
+                ],
+                "text": "Test the thermostat and water pump.",
+                "alts": [
+                  "Thermostat stuck or water pump fault can cause it."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "fan",
+                  "clogged",
+                  "blocked",
+                  "fins"
+                ],
+                "text": "Check the radiator fan and whether the radiator is clogged.",
+                "alts": [
+                  "Fan not working or radiator fins blocked."
+                ]
+              }
+            ],
+            "reference": "Check coolant level, leaks and the radiator cap. Test the thermostat and water pump. Check the radiator fan and whether the radiator is clogged."
+          },
+          {
+            "id": "AUT-Q6",
+            "text": "How do you use an OBD scanner on a vehicle?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "obd port",
+                  "connect",
+                  "ignition on",
+                  "dlc"
+                ],
+                "text": "Connect the scanner to the OBD port and turn the ignition on.",
+                "alts": [
+                  "Plug scanner in DLC socket under dashboard with key on."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "fault code",
+                  "dtc",
+                  "live data",
+                  "read"
+                ],
+                "text": "Read the DTC fault codes and live data.",
+                "alts": [
+                  "See the error codes and sensor live data."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "clear",
+                  "erase",
+                  "road test",
+                  "verify"
+                ],
+                "text": "After repair clear the codes and do a road test to verify.",
+                "alts": [
+                  "Erase codes after fixing and take a test drive."
+                ]
+              }
+            ],
+            "reference": "Connect the scanner to the OBD port and turn the ignition on. Read the DTC fault codes and live data. After repair clear the codes and do a road test to verify."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "qp_id": "QP-WLD-01",
+    "title": "Welder (Shielded Metal Arc Welding)",
+    "sector": "Capital Goods",
+    "nsqf_level": 4,
+    "description": "Prepares joints and performs manual metal arc welding of steel structures and components, inspects weld quality and follows welding safety practices.",
+    "skills": [
+      {
+        "name": "arc welding",
+        "nos": 1,
+        "aliases": [
+          "arc welding",
+          "smaw",
+          "stick welding",
+          "manual metal arc",
+          "mma welding",
+          "electric welding"
+        ]
+      },
+      {
+        "name": "mig welding",
+        "nos": 1,
+        "aliases": [
+          "mig welding",
+          "co2 welding",
+          "gmaw"
+        ]
+      },
+      {
+        "name": "gas cutting",
+        "nos": 0,
+        "aliases": [
+          "gas cutting",
+          "oxy acetylene",
+          "gas welding",
+          "cutting torch"
+        ]
+      },
+      {
+        "name": "joint preparation",
+        "nos": 0,
+        "aliases": [
+          "joint preparation",
+          "edge preparation",
+          "bevelling",
+          "grinding",
+          "fit up",
+          "tack welding"
+        ]
+      },
+      {
+        "name": "structural fabrication",
+        "nos": 0,
+        "aliases": [
+          "structural fabrication",
+          "fabrication",
+          "steel structure",
+          "gate grill work",
+          "shed work"
+        ]
+      },
+      {
+        "name": "weld inspection",
+        "nos": 2,
+        "aliases": [
+          "weld inspection",
+          "dye penetrant",
+          "weld testing",
+          "ndt"
+        ]
+      },
+      {
+        "name": "welding safety",
+        "nos": 2,
+        "aliases": [
+          "welding safety",
+          "welding helmet",
+          "fume extraction"
+        ]
+      }
+    ],
+    "tools": [
+      "welding machine",
+      "angle grinder",
+      "chipping hammer",
+      "welding gauge",
+      "clamps",
+      "electrode oven"
+    ],
+    "nos": [
+      {
+        "id": "WLD-N01",
+        "title": "Prepare joints and select consumables",
+        "bridge_module": "Joint design, electrode & current selection (8 hrs)",
+        "questions": [
+          {
+            "id": "WLD-Q1",
+            "text": "How do you prepare a joint before arc welding?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "clean",
+                  "rust",
+                  "oil",
+                  "wire brush",
+                  "grinder"
+                ],
+                "text": "Clean rust, oil and paint from the joint with a wire brush or grinder.",
+                "alts": [
+                  "Grind the surface to remove rust and dirt.",
+                  "grinder se jang saaf karte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "bevel",
+                  "edge",
+                  "root gap",
+                  "v groove"
+                ],
+                "text": "Do edge preparation like a V bevel and keep the correct root gap.",
+                "alts": [
+                  "Make bevel on thick plates and leave gap at root."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "tack",
+                  "fit up",
+                  "clamp",
+                  "align"
+                ],
+                "text": "Fit up and align with clamps and tack weld.",
+                "alts": [
+                  "Clamp the pieces in line and put tack welds."
+                ]
+              }
+            ],
+            "reference": "Clean rust, oil and paint from the joint with a wire brush or grinder. Do edge preparation like a V bevel and keep the correct root gap. Fit up and align with clamps and tack weld."
+          },
+          {
+            "id": "WLD-Q2",
+            "text": "How do you select the electrode and welding current?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "electrode",
+                  "e6013",
+                  "e7018",
+                  "base metal",
+                  "material"
+                ],
+                "text": "Choose the electrode type, like E6013 or E7018, as per the base metal.",
+                "alts": [
+                  "Electrode is selected according to the material being welded."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "diameter",
+                  "thickness",
+                  "size"
+                ],
+                "text": "Select the electrode diameter as per plate thickness.",
+                "alts": [
+                  "Thicker plate needs bigger size rod.",
+                  "plate moti ho to bada rod lete hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "current",
+                  "ampere",
+                  "amps",
+                  "polarity",
+                  "ac",
+                  "dc"
+                ],
+                "text": "Set current around 40 amps per mm of diameter and the correct polarity.",
+                "alts": [
+                  "Ampere is set as per rod size and AC or DC polarity is chosen."
+                ]
+              }
+            ],
+            "reference": "Choose the electrode type, like E6013 or E7018, as per the base metal. Select the electrode diameter as per plate thickness. Set current around 40 amps per mm of diameter and the correct polarity."
+          }
+        ]
+      },
+      {
+        "id": "WLD-N02",
+        "title": "Perform SMAW welding",
+        "bridge_module": "Arc control & defect prevention (12 hrs)",
+        "questions": [
+          {
+            "id": "WLD-Q3",
+            "text": "What are common welding defects and their causes?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "porosity",
+                  "moisture",
+                  "blow hole",
+                  "gas"
+                ],
+                "text": "Porosity or blow holes caused by moisture and contamination.",
+                "alts": [
+                  "Blow holes come from wet electrodes or dirty metal."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "undercut",
+                  "current",
+                  "angle"
+                ],
+                "text": "Undercut caused by high current or wrong electrode angle.",
+                "alts": [
+                  "Too much current makes undercut on the edges."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "fusion",
+                  "penetration",
+                  "slag inclusion",
+                  "spatter"
+                ],
+                "text": "Lack of fusion, incomplete penetration and slag inclusion from low current or poor cleaning.",
+                "alts": [
+                  "Slag trapped inside and not proper penetration when current is low."
+                ]
+              }
+            ],
+            "reference": "Porosity or blow holes caused by moisture and contamination. Undercut caused by high current or wrong electrode angle. Lack of fusion, incomplete penetration and slag inclusion from low current or poor cleaning."
+          },
+          {
+            "id": "WLD-Q4",
+            "text": "Explain how to maintain proper arc length and travel speed.",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "arc length",
+                  "diameter",
+                  "equal"
+                ],
+                "text": "Keep the arc length about equal to the electrode diameter.",
+                "alts": [
+                  "Gap between rod and job should be same as rod diameter."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "travel speed",
+                  "uniform",
+                  "bead",
+                  "steady"
+                ],
+                "text": "Move at a steady travel speed to get a uniform bead.",
+                "alts": [
+                  "Same speed throughout so bead is even.",
+                  "ek jaisi speed se chalate hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "angle",
+                  "degree",
+                  "70",
+                  "80"
+                ],
+                "text": "Hold the electrode at 70 to 80 degrees.",
+                "alts": [
+                  "Rod is kept at about 75 degree angle."
+                ]
+              }
+            ],
+            "reference": "Keep the arc length about equal to the electrode diameter. Move at a steady travel speed to get a uniform bead. Hold the electrode at 70 to 80 degrees."
+          }
+        ]
+      },
+      {
+        "id": "WLD-N03",
+        "title": "Ensure safety and inspect welds",
+        "bridge_module": "Welding safety & weld inspection (6 hrs)",
+        "questions": [
+          {
+            "id": "WLD-Q5",
+            "text": "What PPE is needed for welding?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "helmet",
+                  "shield",
+                  "filter",
+                  "glass",
+                  "shade"
+                ],
+                "text": "A welding helmet or shield with the proper filter glass.",
+                "alts": [
+                  "Face shield with dark glass."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "gloves",
+                  "leather",
+                  "apron",
+                  "shoes"
+                ],
+                "text": "Leather gloves, apron and safety shoes.",
+                "alts": [
+                  "Leather hand gloves, apron and boots.",
+                  "chamde ke dastane aur apron."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "ventilation",
+                  "fume",
+                  "extinguisher",
+                  "fire"
+                ],
+                "text": "Good ventilation or fume extraction and a fire extinguisher nearby.",
+                "alts": [
+                  "Exhaust for fumes and keep fire extinguisher."
+                ]
+              }
+            ],
+            "reference": "A welding helmet or shield with the proper filter glass. Leather gloves, apron and safety shoes. Good ventilation or fume extraction and a fire extinguisher nearby."
+          },
+          {
+            "id": "WLD-Q6",
+            "text": "How do you inspect a finished weld?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "visual",
+                  "crack",
+                  "bead",
+                  "profile"
+                ],
+                "text": "Visual inspection of bead profile and cracks.",
+                "alts": [
+                  "Look at the bead shape and see any crack."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "slag",
+                  "gauge",
+                  "size",
+                  "chipping hammer"
+                ],
+                "text": "Remove slag with a chipping hammer and check size with a weld gauge.",
+                "alts": [
+                  "Chip off slag and measure with gauge."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "dye penetrant",
+                  "bend test",
+                  "ndt",
+                  "radiography",
+                  "ultrasonic"
+                ],
+                "text": "Use dye penetrant, bend test or other NDT methods.",
+                "alts": [
+                  "Do DP test or bend test or X-ray."
+                ]
+              }
+            ],
+            "reference": "Visual inspection of bead profile and cracks. Remove slag with a chipping hammer and check size with a weld gauge. Use dye penetrant, bend test or other NDT methods."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "qp_id": "QP-SEW-01",
+    "title": "Sewing Machine Operator",
+    "sector": "Apparel, Made-ups & Home Furnishing",
+    "nsqf_level": 4,
+    "description": "Operates industrial single needle lockstitch and overlock machines to stitch garment components to specification, and maintains quality and machine upkeep.",
+    "skills": [
+      {
+        "name": "machine threading",
+        "nos": 0,
+        "aliases": [
+          "machine threading",
+          "threading",
+          "bobbin winding",
+          "machine setting"
+        ]
+      },
+      {
+        "name": "single needle lockstitch",
+        "nos": 1,
+        "aliases": [
+          "single needle lockstitch",
+          "snls",
+          "lockstitch machine",
+          "single needle"
+        ]
+      },
+      {
+        "name": "overlock machine",
+        "nos": 1,
+        "aliases": [
+          "overlock machine",
+          "overlock",
+          "serger",
+          "edge finishing"
+        ]
+      },
+      {
+        "name": "garment stitching",
+        "nos": 1,
+        "aliases": [
+          "garment stitching",
+          "stitching",
+          "tailoring",
+          "shirt stitching",
+          "blouse stitching",
+          "silai"
+        ]
+      },
+      {
+        "name": "pattern cutting",
+        "nos": 1,
+        "aliases": [
+          "pattern cutting",
+          "cutting",
+          "kataai"
+        ]
+      },
+      {
+        "name": "quality checking",
+        "nos": 2,
+        "aliases": [
+          "quality checking",
+          "quality check",
+          "checking",
+          "measurement check"
+        ]
+      },
+      {
+        "name": "machine maintenance",
+        "nos": 2,
+        "aliases": [
+          "machine maintenance",
+          "oiling",
+          "machine cleaning"
+        ]
+      }
+    ],
+    "tools": [
+      "industrial sewing machine",
+      "overlock machine",
+      "scissors",
+      "measuring tape",
+      "seam ripper"
+    ],
+    "nos": [
+      {
+        "id": "SEW-N01",
+        "title": "Set up the sewing machine",
+        "bridge_module": "Machine threading, tension & needle selection (6 hrs)",
+        "questions": [
+          {
+            "id": "SEW-Q1",
+            "text": "How do you thread a single needle lockstitch machine and set it up?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "guide",
+                  "tension disc",
+                  "take up lever",
+                  "needle"
+                ],
+                "text": "Pass the thread through the guides, tension discs and take-up lever to the needle.",
+                "alts": [
+                  "Thread goes from guides through tension and take up lever into the needle eye.",
+                  "dhaga guide aur tension se leke sui me dalte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "bobbin",
+                  "bobbin case",
+                  "wind"
+                ],
+                "text": "Wind the bobbin and insert it in the bobbin case.",
+                "alts": [
+                  "Fill bobbin and put it in bobbin case."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "needle size",
+                  "fabric",
+                  "stitch length",
+                  "spi"
+                ],
+                "text": "Choose needle size as per fabric and set stitch length.",
+                "alts": [
+                  "Set SPI and use correct needle for the cloth."
+                ]
+              }
+            ],
+            "reference": "Pass the thread through the guides, tension discs and take-up lever to the needle. Wind the bobbin and insert it in the bobbin case. Choose needle size as per fabric and set stitch length."
+          },
+          {
+            "id": "SEW-Q2",
+            "text": "Stitches are skipping. What will you check?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "needle",
+                  "bent",
+                  "blunt",
+                  "wrong"
+                ],
+                "text": "Check if the needle is bent, blunt or wrongly inserted.",
+                "alts": [
+                  "Needle may be bent or put wrong way.",
+                  "sui tedhi to nahi dekhte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "threading",
+                  "tension"
+                ],
+                "text": "Check the threading and thread tension.",
+                "alts": [
+                  "Rethread the machine and adjust tension."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "timing",
+                  "hook",
+                  "fabric"
+                ],
+                "text": "Check hook timing and that the needle suits the fabric.",
+                "alts": [
+                  "Hook timing may be off."
+                ]
+              }
+            ],
+            "reference": "Check if the needle is bent, blunt or wrongly inserted. Check the threading and thread tension. Check hook timing and that the needle suits the fabric."
+          }
+        ]
+      },
+      {
+        "id": "SEW-N02",
+        "title": "Perform stitching operations",
+        "bridge_module": "Seam construction & machine types (10 hrs)",
+        "questions": [
+          {
+            "id": "SEW-Q3",
+            "text": "How do you sew a straight seam with the proper seam allowance?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "seam allowance",
+                  "guide",
+                  "mark",
+                  "1 cm"
+                ],
+                "text": "Mark the seam allowance or use a seam guide.",
+                "alts": [
+                  "Keep 1 cm allowance using the guide on the plate."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "backtack",
+                  "reverse",
+                  "lock"
+                ],
+                "text": "Backtack at the start and end of the seam.",
+                "alts": [
+                  "Do reverse stitch at both ends to lock.",
+                  "shuru aur end me ulta silai karte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "pull",
+                  "guide",
+                  "speed",
+                  "steady"
+                ],
+                "text": "Guide the fabric without pulling, at a steady speed.",
+                "alts": [
+                  "Do not pull the cloth, just guide it at even speed."
+                ]
+              }
+            ],
+            "reference": "Mark the seam allowance or use a seam guide. Backtack at the start and end of the seam. Guide the fabric without pulling, at a steady speed."
+          },
+          {
+            "id": "SEW-Q4",
+            "text": "What is the difference between lockstitch and overlock and where are they used?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "lockstitch",
+                  "two threads",
+                  "interlock",
+                  "seam"
+                ],
+                "text": "Lockstitch uses two threads that interlock and is used for main seams.",
+                "alts": [
+                  "In lockstitch needle and bobbin thread lock together for joining seams."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "overlock",
+                  "edge",
+                  "fray"
+                ],
+                "text": "Overlock finishes raw edges and stops fraying.",
+                "alts": [
+                  "Overlock is for edge finishing so cloth does not open."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "knife",
+                  "trim",
+                  "3 thread",
+                  "4 thread",
+                  "looper"
+                ],
+                "text": "Overlock uses 3 to 5 threads with loopers and a knife trims the edge.",
+                "alts": [
+                  "It has loopers and a knife that cuts extra cloth."
+                ]
+              }
+            ],
+            "reference": "Lockstitch uses two threads that interlock and is used for main seams. Overlock finishes raw edges and stops fraying. Overlock uses 3 to 5 threads with loopers and a knife trims the edge."
+          }
+        ]
+      },
+      {
+        "id": "SEW-N03",
+        "title": "Maintain quality and machine upkeep",
+        "bridge_module": "Garment QC & machine care (6 hrs)",
+        "questions": [
+          {
+            "id": "SEW-Q5",
+            "text": "How do you check the quality of a stitched garment?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "measurement",
+                  "measure",
+                  "spec",
+                  "size chart"
+                ],
+                "text": "Check measurements against the spec sheet.",
+                "alts": [
+                  "Measure the garment and match with size chart."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "pucker",
+                  "skip",
+                  "broken",
+                  "uneven"
+                ],
+                "text": "Look for stitch defects like puckering, skipped or broken stitches.",
+                "alts": [
+                  "See if stitches are uneven or cloth is puckered."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "trim",
+                  "stain",
+                  "record",
+                  "defect"
+                ],
+                "text": "Check thread trimming and stains and record the defects.",
+                "alts": [
+                  "Cut loose threads, check stains and note defects."
+                ]
+              }
+            ],
+            "reference": "Check measurements against the spec sheet. Look for stitch defects like puckering, skipped or broken stitches. Check thread trimming and stains and record the defects."
+          },
+          {
+            "id": "SEW-Q6",
+            "text": "What daily maintenance do you do on your sewing machine?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "clean",
+                  "lint",
+                  "dust",
+                  "feed dog"
+                ],
+                "text": "Clean lint and dust from the feed dog and bobbin area.",
+                "alts": [
+                  "Remove dust below the feed dog.",
+                  "machine ki safai karte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "oil",
+                  "oiling"
+                ],
+                "text": "Oil the machine at the marked points.",
+                "alts": [
+                  "Put oil daily."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "belt",
+                  "mechanic",
+                  "report"
+                ],
+                "text": "Check the needle and belt and report problems to the mechanic.",
+                "alts": [
+                  "If belt is loose inform mechanic."
+                ]
+              }
+            ],
+            "reference": "Clean lint and dust from the feed dog and bobbin area. Oil the machine at the marked points. Check the needle and belt and report problems to the mechanic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "qp_id": "QP-SOL-01",
+    "title": "Solar PV Installer",
+    "sector": "Green Jobs",
+    "nsqf_level": 4,
+    "description": "Surveys sites, installs, commissions and maintains rooftop solar photovoltaic systems including panels, mounting structures, inverters and wiring.",
+    "skills": [
+      {
+        "name": "site survey",
+        "nos": 0,
+        "aliases": [
+          "site survey",
+          "shadow analysis",
+          "rooftop survey",
+          "load assessment"
+        ]
+      },
+      {
+        "name": "system sizing",
+        "nos": 0,
+        "aliases": [
+          "system sizing",
+          "solar sizing",
+          "kw calculation"
+        ]
+      },
+      {
+        "name": "solar panel installation",
+        "nos": 1,
+        "aliases": [
+          "solar panel installation",
+          "panel mounting",
+          "module installation",
+          "mounting structure",
+          "rooftop solar"
+        ]
+      },
+      {
+        "name": "dc wiring",
+        "nos": 1,
+        "aliases": [
+          "dc wiring",
+          "mc4 connector",
+          "string wiring",
+          "dcdb",
+          "solar cable"
+        ]
+      },
+      {
+        "name": "inverter installation",
+        "nos": 1,
+        "aliases": [
+          "inverter installation",
+          "inverter",
+          "on grid inverter",
+          "off grid",
+          "battery bank"
+        ]
+      },
+      {
+        "name": "earthing and lightning arrester",
+        "nos": 1,
+        "aliases": [
+          "earthing and lightning arrester",
+          "lightning arrester",
+          "earthing",
+          "spd"
+        ]
+      },
+      {
+        "name": "commissioning",
+        "nos": 2,
+        "aliases": [
+          "commissioning",
+          "net metering",
+          "net meter",
+          "testing and commissioning"
+        ]
+      },
+      {
+        "name": "solar maintenance",
+        "nos": 2,
+        "aliases": [
+          "solar maintenance",
+          "panel cleaning",
+          "solar o&m",
+          "preventive maintenance"
+        ]
+      }
+    ],
+    "tools": [
+      "multimeter",
+      "clamp meter",
+      "solar pathfinder",
+      "mc4 crimper",
+      "torque wrench",
+      "megger"
+    ],
+    "nos": [
+      {
+        "id": "SOL-N01",
+        "title": "Conduct site survey and system sizing",
+        "bridge_module": "Shadow analysis & PV sizing (8 hrs)",
+        "questions": [
+          {
+            "id": "SOL-Q1",
+            "text": "What do you check during the site survey for a rooftop solar system?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "shadow",
+                  "shade",
+                  "obstruction"
+                ],
+                "text": "Do shadow analysis for trees, buildings and other obstructions.",
+                "alts": [
+                  "See that no shade falls on the roof area.",
+                  "chhat par chhaya to nahi aati dekhte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "south",
+                  "orientation",
+                  "tilt",
+                  "latitude"
+                ],
+                "text": "Check south-facing orientation and tilt about equal to latitude.",
+                "alts": [
+                  "Panels should face south with tilt same as latitude."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "roof",
+                  "strength",
+                  "area",
+                  "load",
+                  "bill"
+                ],
+                "text": "Check roof strength, shadow-free area and the electricity bill and load.",
+                "alts": [
+                  "Check the roof is strong, area available and monthly bill."
+                ]
+              }
+            ],
+            "reference": "Do shadow analysis for trees, buildings and other obstructions. Check south-facing orientation and tilt about equal to latitude. Check roof strength, shadow-free area and the electricity bill and load."
+          },
+          {
+            "id": "SOL-Q2",
+            "text": "How do you size a rooftop solar system for a home?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "units",
+                  "kwh",
+                  "bill",
+                  "consumption"
+                ],
+                "text": "Find monthly units consumption in kWh from the electricity bill.",
+                "alts": [
+                  "See how many units are used per month from bill.",
+                  "bill se mahine ke unit dekhte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "4 units",
+                  "per day",
+                  "generation",
+                  "1 kw"
+                ],
+                "text": "1 kW generates about 4 units per day.",
+                "alts": [
+                  "One kilowatt gives roughly 4 units daily."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "panel",
+                  "inverter",
+                  "capacity",
+                  "area"
+                ],
+                "text": "Decide the number of panels, inverter capacity and roof area of about 10 sq m per kW.",
+                "alts": [
+                  "Then select panels, inverter size and check area needed."
+                ]
+              }
+            ],
+            "reference": "Find monthly units consumption in kWh from the electricity bill. 1 kW generates about 4 units per day. Decide the number of panels, inverter capacity and roof area of about 10 sq m per kW."
+          }
+        ]
+      },
+      {
+        "id": "SOL-N02",
+        "title": "Install solar PV system",
+        "bridge_module": "Structure, module & DC string installation (12 hrs)",
+        "questions": [
+          {
+            "id": "SOL-Q3",
+            "text": "Explain the steps to install solar panels on a rooftop.",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "structure",
+                  "mounting",
+                  "anchor",
+                  "bolts",
+                  "tilt"
+                ],
+                "text": "Fix the mounting structure with anchor bolts at the correct tilt.",
+                "alts": [
+                  "Install the structure on roof using anchor fasteners."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "panel",
+                  "clamp",
+                  "module"
+                ],
+                "text": "Mount the panels on the structure with clamps.",
+                "alts": [
+                  "Modules are fixed with mid and end clamps.",
+                  "panel ko clamp se kaste hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "mc4",
+                  "string",
+                  "series",
+                  "dc cable",
+                  "dcdb",
+                  "inverter"
+                ],
+                "text": "Connect the panels in strings with MC4 connectors and run DC cable through the DCDB to the inverter.",
+                "alts": [
+                  "Wire panels in series using MC4 and connect to inverter through DCDB."
+                ]
+              }
+            ],
+            "reference": "Fix the mounting structure with anchor bolts at the correct tilt. Mount the panels on the structure with clamps. Connect the panels in strings with MC4 connectors and run DC cable through the DCDB to the inverter."
+          },
+          {
+            "id": "SOL-Q4",
+            "text": "Why are earthing and a lightning arrester important in a solar installation?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "shock",
+                  "leakage",
+                  "safety"
+                ],
+                "text": "Earthing protects people from shock due to leakage current.",
+                "alts": [
+                  "It gives safety from current leakage."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "lightning",
+                  "arrester",
+                  "surge",
+                  "spd"
+                ],
+                "text": "The lightning arrester protects the system from lightning surges.",
+                "alts": [
+                  "LA and SPD save equipment from lightning and surges.",
+                  "bijli girne se bachata hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "earth pit",
+                  "separate",
+                  "dc",
+                  "ac"
+                ],
+                "text": "Separate earth pits are made for DC, AC and the lightning arrester.",
+                "alts": [
+                  "Three separate earth pits for AC side, DC side and LA."
+                ]
+              }
+            ],
+            "reference": "Earthing protects people from shock due to leakage current. The lightning arrester protects the system from lightning surges. Separate earth pits are made for DC, AC and the lightning arrester."
+          }
+        ]
+      },
+      {
+        "id": "SOL-N03",
+        "title": "Commission and maintain solar PV system",
+        "bridge_module": "Commissioning tests & O&M (8 hrs)",
+        "questions": [
+          {
+            "id": "SOL-Q5",
+            "text": "How do you commission a grid-tied solar system?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "polarity",
+                  "open circuit",
+                  "voc",
+                  "voltage"
+                ],
+                "text": "Check string polarity and open circuit voltage.",
+                "alts": [
+                  "Measure Voc of each string and confirm polarity."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "insulation",
+                  "earth resistance",
+                  "megger"
+                ],
+                "text": "Test insulation resistance and earth resistance.",
+                "alts": [
+                  "Do megger test and check earth resistance."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "sequence",
+                  "net meter",
+                  "monitor",
+                  "switch on"
+                ],
+                "text": "Switch on in sequence, DC then AC, verify the net meter and monitor output.",
+                "alts": [
+                  "Turn on DC side then AC side, check net meter and monitoring."
+                ]
+              }
+            ],
+            "reference": "Check string polarity and open circuit voltage. Test insulation resistance and earth resistance. Switch on in sequence, DC then AC, verify the net meter and monitor output."
+          },
+          {
+            "id": "SOL-Q6",
+            "text": "What preventive maintenance is done on a solar plant?",
+            "key_points": [
+              {
+                "weight": 1,
+                "keywords": [
+                  "clean",
+                  "dust",
+                  "water",
+                  "cloth"
+                ],
+                "text": "Clean the panels with water and a soft cloth.",
+                "alts": [
+                  "Wash dust from modules.",
+                  "panel ko paani se saaf karte hai."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "connection",
+                  "loose",
+                  "hot spot",
+                  "cable"
+                ],
+                "text": "Check connections and cables for looseness and hot spots.",
+                "alts": [
+                  "Tighten loose connections and look for hot spots."
+                ]
+              },
+              {
+                "weight": 1,
+                "keywords": [
+                  "inverter",
+                  "log",
+                  "generation",
+                  "monitor"
+                ],
+                "text": "Check the inverter logs and monitor generation.",
+                "alts": [
+                  "Check inverter display and daily generation."
+                ]
+              }
+            ],
+            "reference": "Clean the panels with water and a soft cloth. Check connections and cables for looseness and hot spots. Check the inverter logs and monitor generation."
+          }
+        ]
+      }
+    ]
+  }
+]
